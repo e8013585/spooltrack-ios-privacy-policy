@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SpoolTrack for iPhone and iPad – Support</title>
+<style>
+  :root { color-scheme: light dark; --fg: #24170e; --muted: #6b5848; --bg: #fbf5f0; --accent: #a8480a; }
+  @media (prefers-color-scheme: dark) { :root { --fg: #f3e8df; --muted: #cdbcae; --bg: #1a120c; --accent: #ffb070; } }
+  body { margin: 0; background: var(--bg); color: var(--fg); font: 16px/1.6 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+  main { max-width: 760px; margin: 0 auto; padding: 32px 16px 64px; overflow-wrap: break-word; }
+  h1 { color: var(--accent); margin-bottom: 4px; line-height: 1.25; }
+  h2 { margin-top: 32px; font-size: 1.15rem; }
+  .muted { color: var(--muted); }
+  a { color: var(--accent); }
+  li { margin-bottom: 6px; }
+  table { border-collapse: collapse; width: 100%; font-size: .95rem; }
+  th, td { text-align: left; vertical-align: top; padding: 6px 8px; border-bottom: 1px solid color-mix(in srgb, var(--muted) 30%, transparent); }
+</style>
+</head>
+<body>
+<main>
+<h1>SpoolTrack support</h1>
+<p class="muted">SpoolTrack: Filament Inventory, for iPhone and iPad · Developer: Hasan Bayramoglu</p>
+
+<p>SpoolTrack keeps your inventory on your device. It has no account and no server.</p>
+
+<h2>Contact</h2>
+<p>Email <a href="mailto:hasan.bayramoglu.developer@gmail.com">hasan.bayramoglu.developer@gmail.com</a>. Please say which device and iOS version you use.</p>
+
+<h2>Spools</h2>
+<ul>
+  <li><strong>Adding a spool.</strong> Tap + in Spools. A material, a color name and the purchase weight are needed. Everything else is optional.</li>
+  <li><strong>A spool you already started.</strong> Enter what is left under Remaining when you add it. If you leave the field empty, the spool is full.</li>
+  <li><strong>Weigh without the spool.</strong> All weights are for the filament alone. If you weigh a spool, subtract the weight of the empty one.</li>
+  <li><strong>The remaining weight is wrong.</strong> Open the spool and tap Correct Remaining. The difference is noted in its history.</li>
+  <li><strong>I can't lower the purchase weight.</strong> It can't be less than what is left. Correct the remaining weight first.</li>
+  <li><strong>I can't delete a spool.</strong> A print job uses it. Archive the spool instead, or delete those print jobs first.</li>
+  <li><strong>Archived spools</strong> stay out of print jobs and Low Stock. Find them at the bottom of Spools, or search for them.</li>
+</ul>
+
+<h2>Print jobs</h2>
+<ul>
+  <li><strong>Logging a print.</strong> Tap + in Jobs, choose the spool and enter the grams your slicer shows. For a print with several filaments, tap Add Another Spool.</li>
+  <li><strong>Not Enough Filament.</strong> The job uses more than the spool has. If you save anyway, the spool goes down to 0 g.</li>
+  <li><strong>Changing a saved job.</strong> You can change its name, date and notes. To change spools or weights, delete the job and add it again. Deleting it puts the filament back, up to the purchase weight of the spool.</li>
+</ul>
+
+<h2>What a print costs</h2>
+<p>SpoolTrack divides the price of a spool by its purchase weight and multiplies it by the grams taken from it. A spool of 1,000 g for $20 makes 50 g cost $1.</p>
+<ul>
+  <li><strong>A dash instead of a cost</strong> means that a spool had no price when you saved the job. A price you add later counts only for new print jobs.</li>
+  <li><strong>Only the filament counts.</strong> Electricity, wear and failed parts you didn't log aren't included.</li>
+  <li><strong>Currency.</strong> Choose it in Settings. Changing it only changes the sign; no price is converted.</li>
+</ul>
+
+<h2>Low stock</h2>
+<p>A spool is low when it has 200 g or less. Change this for all spools in Settings, or for a single one in its form. There are no notifications.</p>
+
+<h2>Limits of the free version</h2>
+<p>The free version has 3 active spools and 10 print jobs. Archived spools don't count. With SpoolTrack Pro there is no limit.</p>
+
+<h2>Your data</h2>
+<ul>
+  <li><strong>Moving to a new device.</strong> SpoolTrack doesn't sync. Your inventory moves with a device backup or a direct transfer from your old iPhone or iPad.</li>
+  <li><strong>Deleting the app deletes your inventory.</strong> We have no copy and can't restore it.</li>
+</ul>
+
+<h2>SpoolTrack Pro</h2>
+<ul>
+  <li>SpoolTrack Pro is a monthly or yearly subscription. It adds unlimited active spools and print jobs, and removes ads. The yearly plan starts with a 7-day free trial for new subscribers.</li>
+  <li><strong>New device or reinstalled?</strong> In SpoolTrack, open Settings › See Plans and tap Restore Purchases.</li>
+  <li>Cancel or change your plan in the iOS Settings app under your Apple Account › Subscriptions. To avoid being charged after a free trial, cancel at least 24 hours before it ends. Refunds are handled by Apple at <a href="https://reportaproblem.apple.com">reportaproblem.apple.com</a>.</li>
+</ul>
+
+<h2>A record, not advice</h2>
+<p>SpoolTrack is an inventory record. Weights, dry status and costs come from your entries and can be wrong. It gives no printing, fire, fume or material-safety advice. Follow the filament and printer instructions.</p>
+
+<h2>Privacy and terms</h2>
+<p>See the <a href="./">SpoolTrack privacy policy</a> and the <a href="https://e8013585.github.io/spooltrack-ios-terms/">terms of use</a>.</p>
+</main>
+</body>
+</html>
